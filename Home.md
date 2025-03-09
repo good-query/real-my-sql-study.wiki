@@ -1,7 +1,7 @@
 <div align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=5000&pause=2000&color=F7C32D&width=600&lines=⭐WELCOME+TO+REAL-MY-SQL-STUDY⭐"/></div>
 
 
-<h2 align="center">✦ RULE ✦</h2>
+<h1 align="center">✦ RULE ✦</h1>
 
 ```json
 {
