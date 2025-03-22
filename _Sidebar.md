@@ -28,7 +28,7 @@
   </details>
 
 <details>
-	<summary>🎨 전수민 🎨</summary>
+	<summary>🎨전수민🎨</summary>
 	<div markdown=1>
 
 - [[ [전수민]_3.1) 사용자 식별 | [전수민]_3.1) 사용자 식별 ]]
@@ -42,7 +42,7 @@
 
 
 <details>
-  <summary>🗂️ 정민호 🗂️ </summary>
+  <summary>🗂️정민호🗂️ </summary>
   <div markdown=1>
 
 - [[ [정민호]_4.1) MySQL 엔진 아키텍쳐 |[정민호]_4.1) MySQL 엔진 아키텍쳐 ]]
